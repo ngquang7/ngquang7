@@ -1,4 +1,4 @@
-## Hi 👋
+## Lo 👋
 - 📫 My email: luckytran454@gmail.com
 - 📄 My linkedIn: [LinkedIn](https://www.linkedin.com/in/ngquang7)
 
